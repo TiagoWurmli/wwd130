@@ -21,7 +21,7 @@ header {
 
 nav a {
     text-align: center;
-    color: #6BD425;
+    color: #84DC4B;
     text-decoration: none;
     padding: 35px;
     justify-self: center;
@@ -53,7 +53,7 @@ nav a:hover {
 }
 
 .home-grid, .subpage-grid {
-    background-color: #6BD425;
+    background-color: #84DC4B;
 }
 
 h1 {
@@ -118,7 +118,7 @@ h4 {
 }
 
 footer {
-    background-color: #6BD425;
+    background-color: #84DC4B;
     color: #05204A;
     padding: 25px 50px;
     margin-top: 200px; 
